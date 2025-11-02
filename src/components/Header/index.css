@@ -1,0 +1,87 @@
+.nav-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+}
+
+.nav-content {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 90%;
+  max-width: 1110px;
+  padding-top: 5px;
+  padding-bottom: 5px;
+}
+
+.logo-image {
+    width: 36px;
+    height: 36px;
+}
+
+.logo-heading {
+    font-family: "Roboto";
+    font-weight: 800;
+    font-style: Extra Bold;
+    font-size: 36px;
+    margin-left: 460px;
+    text-align: center;
+    line-height: 100%;
+    letter-spacing: 1px;
+    vertical-align: middle;
+}
+
+.nav-menu {
+  display: flex;
+  flex-direction: row;
+  justify-content: flex-end;
+  align-self: flex-end;
+  flex: 1;
+  list-style-type: none;
+  margin-bottom: 0;
+}
+
+.nav-link {
+  text-decoration: none;
+  margin: 10px;
+  margin-top: 0px;
+  margin-top: 0;
+  font-weight: 400;
+  font-size: 16px;
+  color: #475569;
+  padding-bottom: 20px;
+}
+
+.list-card {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  width: 636;
+  height: 24;
+  top: 140px;
+  left: 402px;
+  opacity: 1;
+  gap: 64px;
+  list-style-type: none;
+}
+
+.list-items {
+    font-family: "Roboto";
+    font-weight: 700;
+    color: #252020;;
+    font-style: Bold;
+    font-size: 20px;
+    line-height: 100%;
+    letter-spacing: 1px;
+    vertical-align: middle;
+
+}
+
+.select-card {
+    width: 52;
+    height: 16;
+    opacity: 1;
+    gap: 5px;
+    border: none;
+    font-weight: bold;
+}
